@@ -13,7 +13,7 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
   Python CLI via API, QGIS client via API
 
 
-## Key Assumtions
+## Key Assumptions
 * it is possible to validate even large Geopackage DBs stored on S3 using Lambda
     functions (using GDAL vsis3 or using some other method)
 
