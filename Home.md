@@ -1,1 +1,3 @@
-Welcome to the linz-data-llake3 wiki!
+# WIP Architecture
+
+![architecture](images/high-level-architecture.png)
