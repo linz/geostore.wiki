@@ -9,8 +9,8 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 * all dataset types will be stored in S3 as one or multiple files (under dataset
   ID prefix). TIFF files for raster data, Geopackage SQLITE DB for vector data
   or as Pointcloud file format
-* proposed user interfaces are: Web API, Python CLI using API, QGIS client using
-  API
+* proposed user interfaces are: Web API (mostly asynchronous, non-blocking),
+  Python CLI via API, QGIS client via API
 
 
 ## Key Assumtions
