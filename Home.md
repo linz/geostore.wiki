@@ -2,15 +2,20 @@
 
 _NOTE: This document will be migrated to Confluence once ready for public view._
 
+![architecture](images/high-level-architecture.png)
+
 
 ## Key Concepts
 * all dataset types will be stored in S3 as one or multiple files (under dataset
   ID prefix). TIFF files for raster data, Geopackage SQLITE DB for vector data
   or as Pointcloud file format
-* proposed user interfaces are: API, Python CLI using API, QGIS client using API
+* proposed user interfaces are: Web API, Python CLI using API, QGIS client using
+  API
 
 
-![architecture](images/high-level-architecture.png)
+## Key Assumtions
+* it is possible to validate even large Geopackage DBs stored on S3 using Lambda
+    functions (using GDAL vsis3 or using some other method)
 
 
 ## Pros and Cons of Storing All Datasets as Files
