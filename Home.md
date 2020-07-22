@@ -2,8 +2,13 @@
 
 _NOTE: This document will be migrated to Confluence once ready for public view._
 
+## Authentication
 ![authentication](images/high-level-api-authentication.png)
+
+## Datasets
 ![datasets](images/high-level-api-datasets.png)
+
+## Versions
 ![versions](images/high-level-api-versions.png)
 
 
