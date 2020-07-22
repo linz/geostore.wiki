@@ -14,15 +14,16 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 
 ## Key Concepts
 * all dataset types will be stored in S3 as one or multiple files (under dataset
-  ID prefix). TIFF files for raster data, Geopackage SQLITE DB for vector data
-  or as Pointcloud file format
-* proposed user interfaces are: Web API (mostly asynchronous, non-blocking),
-  Python CLI via API, QGIS client via API
-
-
-## Key Assumptions
-* it is possible to validate even large Geopackage DBs stored on S3 using Lambda
-    functions (using GDAL vsis3 or using some other method)
+  ID prefix). Geospatial metadata (STAC) will be provided as file with dataset
+  data files.
+* data formats:
+    * TIFF files for raster data
+    * Geopackage SQLITE DB for vector data
+    * LAS files (?) for Pointcloud
+* proposed user interfaces are:
+    * Web API (mostly asynchronous, non-blocking)
+    * Python CLI using API
+    * QGIS client via API or Web client using API
 
 
 ## Pros and Cons of Storing All Datasets as Files
