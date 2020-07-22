@@ -11,6 +11,9 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 ## Versions
 ![versions](images/high-level-api-versions.png)
 
+## Workspaces
+![workspaces](images/high-level-api-workspaces.png)
+
 
 ## Key Concepts
 * all dataset types will be stored in S3 as one or multiple files (under dataset
