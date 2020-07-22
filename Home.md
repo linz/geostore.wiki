@@ -2,6 +2,22 @@
 
 _NOTE: This document will be migrated to Confluence once ready for public view._
 
+
+# Key Concepts
+* all dataset types will be stored in S3 as one or multiple files (under dataset
+  ID prefix). Geospatial metadata (STAC) will be provided as file with dataset
+  data files.
+* data formats:
+    * TIFF files for raster data
+    * Geopackage SQLITE DB for vector data
+    * LAS files (?) for Pointcloud
+* proposed user interfaces are:
+    * Web API (mostly asynchronous, non-blocking)
+    * Python CLI using API
+    * QGIS client via API or Web client using API
+
+
+# API
 ## Authentication
 ![authentication](images/high-level-api-authentication.png)
 
@@ -48,20 +64,6 @@ and modify data in Staging S3 Bucket. This is useful in case dataset validation
 is failing.
 
 ![workspaces](images/high-level-api-workspaces.png)
-
-
-# Key Concepts
-* all dataset types will be stored in S3 as one or multiple files (under dataset
-  ID prefix). Geospatial metadata (STAC) will be provided as file with dataset
-  data files.
-* data formats:
-    * TIFF files for raster data
-    * Geopackage SQLITE DB for vector data
-    * LAS files (?) for Pointcloud
-* proposed user interfaces are:
-    * Web API (mostly asynchronous, non-blocking)
-    * Python CLI using API
-    * QGIS client via API or Web client using API
 
 
 # Pros and Cons of Storing All Datasets as Files
