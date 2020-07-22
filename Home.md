@@ -37,7 +37,7 @@ Dataset version is data container in particular version.
 Before new dataset version or patch version is created, dataset upload must be
 created using `/dataset/{id}uploads/` endpoint and POST request method. This
 request will return temporary pre-signed S3 URLs for all dataset files and
-metadata file.
+mandatory geospatial metadata file.
 
 Dataset files are uploaded using pre-signed S3 URLs directly to **Staging S3
 Bucket**.  Once all data upload is finished, successful upload is confirmed by
@@ -48,13 +48,13 @@ created by POST request to `/datasets/{id}/versions/` endpoint. This request
 will trigger dataset validation first and if successful, dataset will be
 migrated to **Storage S3 Bucket**.
 
-In case of subsequent need to modify already existing dataset version (for
-example adding some additional imagery files), dataset can be patched using PUT
-request method to `/datasets/{id}/versions/` endpoint. In this case new dataset
-patch version is created and dataset is modified by patch content (TODO: how to
-delete some dataset files using patch ?). The same data validation process as
-during new dataset version creation is applied for dataset patch version
-creation.
+In case of subsequent need to modify already existing dataset version or dataset
+metadata (for example adding some additional imagery files or updating
+metadata), dataset can be patched using PUT request method to
+`/datasets/{id}/versions/` endpoint. In this case new dataset patch version is
+created and dataset is modified by patch content (TODO: how to delete some
+dataset files using patch ?). The same data validation process as during new
+dataset version creation is applied for dataset patch version creation.
 
 ![versions](images/high-level-api-versions.png)
 
@@ -65,6 +65,14 @@ useful in case dataset validation is failing and Data Manager wants to avoid
 re-upload of large dataset.
 
 ![workspaces](images/high-level-api-workspaces.png)
+
+## Dataset Metadata
+Dataset geospatial metadata is always uploaded with dataset. Metadata can be
+requested by special GET request method to
+`/dataset/{id}/version/{id}/metadata/` endpoint.
+
+![metadata](images/high-level-api-metadata.png)
+
 
 
 # Pros and Cons of Storing All Datasets as Files
