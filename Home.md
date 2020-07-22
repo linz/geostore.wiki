@@ -2,7 +2,9 @@
 
 _NOTE: This document will be migrated to Confluence once ready for public view._
 
-![architecture](images/high-level-architecture.png)
+![authentication](images/high-level-api-authentication.png)
+![datasets](images/high-level-api-datasets.png)
+![versions](images/high-level-api-versions.png)
 
 
 ## Key Concepts
