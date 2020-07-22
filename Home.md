@@ -31,7 +31,7 @@ updated using PUT method and can be deleted by DELETE method.
 
 ![datasets](images/high-level-api-datasets.png)
 
-## Dataset Versions
+## Dataset Versions and Patches
 Dataset version is data container in particular version.
 
 Before new dataset version or patch version is created, dataset upload must be
@@ -58,10 +58,11 @@ creation.
 
 ![versions](images/high-level-api-versions.png)
 
-## Workspaces
+## Geospatial Desktop Workspaces
 Workspace is pre-built geospatial desktop interface which can be used to check
-and modify data in Staging S3 Bucket. This is useful in case dataset validation
-is failing.
+and modify data in Staging S3 Bucket to meet validation requirements. This is
+useful in case dataset validation is failing and Data Manager wants to avoid
+re-upload of large dataset.
 
 ![workspaces](images/high-level-api-workspaces.png)
 
