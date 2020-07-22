@@ -20,7 +20,7 @@
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GroupNode>
-              <y:Geometry height="597.6484375" width="1250.0" x="53.78027343750023" y="840.3429830428083"/>
+              <y:Geometry height="597.6484375" width="1250.0" x="61.28027343750023" y="840.3429830428083"/>
               <y:Fill color="#F5F5F5" transparent="false"/>
               <y:BorderStyle color="#000000" type="dashed" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0" x="0.0" y="0.0">3 Step Process of Staging Dataset Upload to S3 Bucket</y:NodeLabel>
@@ -47,7 +47,7 @@
           <data key="d5"><![CDATA[ApplicationServices_AmazonAPIGateway]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="428.0000000000002" y="963.0336173580952"/>
+              <y:Geometry height="60.0" width="60.0" x="435.5000000000002" y="963.0336173580952"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="64.0">API Gateway</y:NodeLabel>
@@ -62,7 +62,7 @@
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="798.7500000000002" y="1144.2836173580952"/>
+              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="1144.2836173580952"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.0">Data Lake Staging
@@ -78,7 +78,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="798.7500000000002" y="963.0336173580952"/>
+              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="963.0336173580952"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="119.8515625" x="-29.92578125" y="64.0">Dataset Upload Init
@@ -94,7 +94,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="99.50000000000023" y="1139.2836173580952"/>
+              <y:Geometry height="60.0" width="60.0" x="107.00000000000023" y="1139.2836173580952"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.0"/>
@@ -109,7 +109,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[Database_AmazonDynamoDBAccelerator]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="1169.5000000000002" y="963.0336173580952"/>
+              <y:Geometry height="60.0" width="60.0" x="1177.0000000000002" y="963.0336173580952"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="64.0">Application Database</y:NodeLabel>
@@ -265,7 +265,7 @@ State Machine</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="435.5000000000002" y="2032.16732026998"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.0">Data Lake Staging
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.00000000000023">Data Lake Staging
 S3 Bucket</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
@@ -281,7 +281,7 @@ S3 Bucket</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="2030.0369922515372"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="164.705078125" x="-52.3525390625" y="64.0">S3 Batch Dataset Copy to
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="164.705078125" x="-52.3525390625" y="64.00000000000023">S3 Batch Dataset Copy to
 Data Lake Storage Bucket </y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
@@ -427,7 +427,7 @@ below.<y:LabelModel>
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GroupNode>
-              <y:Geometry height="717.0082375852471" width="1250.0" x="45.96142578125023" y="2507.5306015199794"/>
+              <y:Geometry height="717.0082375852471" width="1250.0" x="57.53027343750023" y="2507.5306015199794"/>
               <y:Fill color="#F5F5F5" transparent="false"/>
               <y:BorderStyle color="#000000" type="dashed" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0" x="0.0" y="0.0">Dataset Adjustments (optional, if validation failed)</y:NodeLabel>
@@ -454,10 +454,10 @@ below.<y:LabelModel>
           <data key="d5"><![CDATA[Database_AmazonDynamoDBAccelerator]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="1177.0000000000002" y="2620.7415390199794"/>
+              <y:Geometry height="60.0" width="60.0" x="1188.5688476562502" y="2620.7415390199794"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="64.00000000000023">Application Database</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="64.0">Application Database</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="5"/>
@@ -469,10 +469,10 @@ below.<y:LabelModel>
           <data key="d5"><![CDATA[ApplicationServices_AmazonAPIGateway]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="435.5000000000002" y="2620.7415390199794"/>
+              <y:Geometry height="60.0" width="60.0" x="447.0688476562502" y="2620.7415390199794"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="64.00000000000023">API Gateway</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="64.0">API Gateway</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="1"/>
@@ -484,10 +484,10 @@ below.<y:LabelModel>
           <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="2620.7415390199794"/>
+              <y:Geometry height="60.0" width="60.0" x="817.8188476562502" y="2620.7415390199794"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="129.876953125" x="-34.9384765625" y="64.00000000000023">Workspace Launcher
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="129.876953125" x="-34.9384765625" y="64.0">Workspace Launcher
 Lambda Handler</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
@@ -500,10 +500,10 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="99.50000000000023" y="2620.7415390199794"/>
+              <y:Geometry height="60.0" width="60.0" x="111.06884765625023" y="2620.7415390199794"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.00000000000023"/>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.0"/>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="4"/>
@@ -515,7 +515,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="3046.176129453176"/>
+              <y:Geometry height="60.0" width="60.0" x="817.8188476562502" y="3046.176129453176"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.0">Data Lake Staging
@@ -531,7 +531,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[DesktopAppStreaming_AmazonWorkSpaces]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="99.50000000000023" y="3046.176129453176"/>
+              <y:Geometry height="60.0" width="60.0" x="111.06884765625023" y="3046.176129453176"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="45.90625" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="121.275390625" x="-30.6376953125" y="64.0">Geospatial Desktop
@@ -552,7 +552,7 @@ S3 Bucket</y:NodeLabel>
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GroupNode>
-              <y:Geometry height="688.5911592471302" width="1250.0" x="30.642578125000227" y="3267.616751562604"/>
+              <y:Geometry height="688.5911592471302" width="1250.0" x="57.53027343750023" y="3267.616751562604"/>
               <y:Fill color="#F5F5F5" transparent="false"/>
               <y:BorderStyle color="#000000" type="dashed" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0" x="0.0" y="0.0">Dataset Download (Extract)/Sharing</y:NodeLabel>
@@ -579,7 +579,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Database_AmazonDynamoDBAccelerator]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="1146.3623046875002" y="3392.0504515839157"/>
+              <y:Geometry height="60.0" width="60.0" x="1173.2500000000002" y="3392.0504515839157"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="64.0">Application Database</y:NodeLabel>
@@ -594,7 +594,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[ApplicationServices_AmazonAPIGateway]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="404.8623046875002" y="3392.0504515839157"/>
+              <y:Geometry height="60.0" width="60.0" x="431.7500000000002" y="3392.0504515839157"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="64.0">API Gateway</y:NodeLabel>
@@ -609,7 +609,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="775.6123046875002" y="3392.0504515839157"/>
+              <y:Geometry height="60.0" width="60.0" x="802.5000000000002" y="3392.0504515839157"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="106.1171875" x="-23.05859375" y="64.0">Dataset Versions
@@ -625,7 +625,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="68.86230468750023" y="3392.0504515839157"/>
+              <y:Geometry height="60.0" width="60.0" x="95.75000000000023" y="3392.0504515839157"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.0"/>
@@ -640,7 +640,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="775.6123046875002" y="3739.020410809734"/>
+              <y:Geometry height="60.0" width="60.0" x="802.5000000000002" y="3739.020410809734"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="115.603515625" x="-27.8017578125" y="64.0">Data Lake Storage
@@ -660,7 +660,7 @@ S3 Bucket</y:NodeLabel>
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GroupNode>
-              <y:Geometry height="597.6484375" width="1250.0" x="53.78027343750023" y="203.36143439631155"/>
+              <y:Geometry height="597.6484375" width="1250.0" x="61.28027343750023" y="195.58562755526526"/>
               <y:Fill color="#F5F5F5" transparent="false"/>
               <y:BorderStyle color="#000000" type="dashed" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0" x="0.0" y="0.0">3 Step Process of Staging Dataset Upload to S3 Bucket</y:NodeLabel>
@@ -687,7 +687,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[ApplicationServices_AmazonAPIGateway]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="428.0000000000002" y="332.82237189631155"/>
+              <y:Geometry height="60.0" width="60.0" x="435.5000000000002" y="325.04656505526526"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="64.0">API Gateway</y:NodeLabel>
@@ -702,7 +702,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="798.7500000000002" y="514.0723718963116"/>
+              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="506.29656505526526"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.0">Data Lake Staging
@@ -718,7 +718,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="798.7500000000002" y="332.82237189631155"/>
+              <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="325.04656505526526"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="119.8515625" x="-29.92578125" y="64.0">Dataset Upload Init
@@ -734,7 +734,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="99.50000000000023" y="509.07237189631155"/>
+              <y:Geometry height="60.0" width="60.0" x="107.00000000000023" y="501.29656505526526"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.0"/>
@@ -749,7 +749,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[Database_AmazonDynamoDBAccelerator]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="1169.5000000000002" y="332.82237189631155"/>
+              <y:Geometry height="60.0" width="60.0" x="1177.0000000000002" y="325.04656505526526"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="64.0">Application Database</y:NodeLabel>
@@ -1024,7 +1024,7 @@ not Finished<y:LabelModel>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="-29.98458984375054" tx="0.0" ty="0.0">
-            <y:Point x="129.50000000000023" y="993.0336173580952"/>
+            <y:Point x="137.00000000000023" y="993.0336173580952"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
@@ -1049,8 +1049,8 @@ not Finished<y:LabelModel>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="30.01541015624946" tx="0.0" ty="0.0">
-            <y:Point x="129.50000000000023" y="1326.3947923580952"/>
-            <y:Point x="458.0000000000002" y="1326.3947923580952"/>
+            <y:Point x="137.00000000000023" y="1326.3947923580952"/>
+            <y:Point x="465.5000000000002" y="1326.3947923580952"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
@@ -1232,7 +1232,7 @@ RESP
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="9.513206548360358">
-            <y:Point x="98.86230468750023" y="3778.5336173580945"/>
+            <y:Point x="125.75000000000023" y="3778.5336173580945"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
@@ -1264,7 +1264,7 @@ RESP
           <y:Path sx="15.0" sy="5.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="45.90625" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="263.078125" x="27.476108911422955" y="-52.95314079900095">2. PUT &lt;pre-signed S3 URL(s) + file(s)&gt;
+          <y:EdgeLabel alignment="center" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="45.90625" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="263.078125" x="27.476108911422955" y="-52.95312976895343">2. PUT &lt;pre-signed S3 URL(s) + file(s)&gt;
 
     NOTE: multipart upload in 10 MB chunks<y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
@@ -1284,7 +1284,7 @@ RESP
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="standard" target="standard"/>
-          <y:EdgeLabel alignment="left" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="73.84375" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="193.71484375" x="61.08709113768032" y="9.978139718577154">Store:
+          <y:EdgeLabel alignment="left" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="73.84375" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="193.71484375" x="61.08709113768032" y="9.978120231046546">Store:
   - &lt;upload ID&gt;
   - dataset
   - list of &lt;pre-signed S3 URLs&gt;
@@ -1304,11 +1304,11 @@ RESP
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="-29.98458984375054" tx="0.0" ty="0.0">
-            <y:Point x="129.50000000000023" y="362.82237189631155"/>
+            <y:Point x="137.00000000000023" y="355.04656505526526"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="87.8125" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="218.3359375" x="47.83203125000017" y="-258.4718785919696">1. POST /datasets/{id}/uploads/
+          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="87.8125" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="218.3359375" x="47.83203125000017" y="-258.4718980795003">1. POST /datasets/{id}/uploads/
     
     RESP
       - &lt;upload ID&gt; 
@@ -1329,12 +1329,12 @@ RESP
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="30.01541015624946" tx="0.0" ty="0.0">
-            <y:Point x="129.50000000000023" y="696.1835468963116"/>
-            <y:Point x="458.0000000000002" y="696.1835468963116"/>
+            <y:Point x="137.00000000000023" y="688.4077400552653"/>
+            <y:Point x="465.5000000000002" y="688.4077400552653"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="31.9375" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="217.826171875" x="55.33691406250023" y="141.12702834162405">3. PUT /datasets/{id}/uploads/{id}/
+          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="31.9375" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="217.826171875" x="55.33691406250023" y="141.12703937167157">3. PUT /datasets/{id}/uploads/{id}/
            - state: CREATED<y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
             </y:LabelModel>
