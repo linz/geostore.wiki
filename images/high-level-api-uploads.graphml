@@ -20,14 +20,14 @@
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GroupNode>
-              <y:Geometry height="620.7109374999998" width="1250.0" x="86.56054687500034" y="836.4910188211236"/>
+              <y:Geometry height="661.3359374999999" width="1250.0000000000018" x="86.51660156250023" y="986.0271516336235"/>
               <y:Fill color="#F5F5F5" transparent="false"/>
               <y:BorderStyle color="#000000" type="dashed" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0" x="0.0" y="0.0">3 Step Process of Upload to Data Lake Staging S3 Bucket</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="21.4609375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="1250.0000000000018" x="0.0" y="0.0">3 Step Process of Upload to Data Lake Staging S3 Bucket</y:NodeLabel>
               <y:Shape type="roundrectangle"/>
               <y:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
               <y:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
-              <y:BorderInsets bottom="183" bottomF="182.77030318471316" left="31" leftF="30.719726562499886" right="23" rightF="23.2197265625" top="109" topF="109.29219681528673"/>
+              <y:BorderInsets bottom="57" bottomF="56.99001723580318" left="31" leftF="30.719726562499886" right="23" rightF="23.219726562501364" top="109" topF="109.29219681528673"/>
             </y:GroupNode>
             <y:GroupNode>
               <y:Geometry height="50.0" width="50.0" x="0.0" y="60.0"/>
@@ -47,7 +47,7 @@
           <data key="d5"><![CDATA[ApplicationServices_AmazonAPIGateway]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="460.7802734375002" y="982.2441531364103"/>
+              <y:Geometry height="60.0" width="60.0" x="460.7363281250001" y="1131.7802859489102"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="79.80859375" x="-9.904296875" y="63.999999999999886">API Gateway</y:NodeLabel>
@@ -62,7 +62,7 @@
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="831.5302734375003" y="1163.4941531364102"/>
+              <y:Geometry height="60.0" width="60.0" x="831.4863281250002" y="1313.0302859489102"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.501953125" x="-27.2509765625" y="64.0">Data Lake Staging
@@ -78,7 +78,7 @@ S3 Bucket</y:NodeLabel>
           <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="831.5302734375003" y="982.2441531364103"/>
+              <y:Geometry height="60.0" width="60.0" x="831.4863281250002" y="1131.7802859489102"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="119.8515625" x="-29.92578125" y="63.999999999999886">Dataset Upload Init
@@ -94,7 +94,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="132.28027343750023" y="1158.4941531364102"/>
+              <y:Geometry height="60.0" width="60.0" x="132.2363281250001" y="1308.0302859489102"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="4.0" x="28.0" y="64.0"/>
@@ -109,7 +109,7 @@ Lambda Handler</y:NodeLabel>
           <data key="d5"><![CDATA[Database_AmazonDynamoDBAccelerator]]></data>
           <data key="d6">
             <y:SVGNode>
-              <y:Geometry height="60.0" width="60.0" x="1202.2802734375005" y="982.2441531364103"/>
+              <y:Geometry height="60.0" width="60.0" x="1202.2363281250005" y="1131.7802859489102"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.96875" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="132.12109375" x="-36.060546875" y="63.999999999999886">Application Database</y:NodeLabel>
@@ -120,12 +120,28 @@ Lambda Handler</y:NodeLabel>
             </y:SVGNode>
           </data>
         </node>
+        <node id="n0::n5">
+          <data key="d5"><![CDATA[Compute_AWSLambda_LambdaFunction]]></data>
+          <data key="d6">
+            <y:SVGNode>
+              <y:Geometry height="60.0" width="60.0" x="1030.7226562500005" y="1479.4355718978202"/>
+              <y:Fill color="#CCCCFF" transparent="false"/>
+              <y:BorderStyle color="#000000" type="line" width="1.0"/>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="115.041015625" x="-27.5205078125" y="64.0">Scheduled Daily
+Cleanup Functions</y:NodeLabel>
+              <y:SVGNodeProperties usingVisualBounds="true"/>
+              <y:SVGModel svgBoundsPolicy="0">
+                <y:SVGContent refid="3"/>
+              </y:SVGModel>
+            </y:SVGNode>
+          </data>
+        </node>
       </graph>
     </node>
     <node id="n1">
       <data key="d6">
         <y:GenericNode configuration="com.yworks.flowchart.process">
-          <y:Geometry height="60.0" width="279.0" x="1449.885894184356" y="1163.4941531364102"/>
+          <y:Geometry height="60.0" width="279.0" x="1449.841948871856" y="1313.0302859489102"/>
           <y:Fill color="#FFFF99" color2="#FFFF99" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="custom" textColor="#000000" visible="true" width="177.765625" x="50.6171875" y="14.03125">User has R/W access to all of
@@ -139,24 +155,7 @@ datasets created by him.<y:LabelModel>
         </y:GenericNode>
       </data>
     </node>
-    <node id="n2">
-      <data key="d6">
-        <y:GenericNode configuration="com.yworks.flowchart.process">
-          <y:Geometry height="60.0" width="279.0" x="1449.885894184356" y="982.2441531364103"/>
-          <y:Fill color="#FFFF99" color2="#FFFF99" transparent="false"/>
-          <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="custom" textColor="#000000" visible="true" width="215.23046875" x="31.884765625" y="14.03125">TODO: implement some cleanup of
-expired and not finished uploads<y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-        </y:GenericNode>
-      </data>
-    </node>
-    <node id="n3" yfiles.foldertype="group">
+    <node id="n2" yfiles.foldertype="group">
       <data key="d4"/>
       <data key="d6">
         <y:ProxyAutoBoundsNode>
@@ -184,8 +183,8 @@ expired and not finished uploads<y:LabelModel>
           </y:Realizers>
         </y:ProxyAutoBoundsNode>
       </data>
-      <graph edgedefault="directed" id="n3:">
-        <node id="n3::n0">
+      <graph edgedefault="directed" id="n2:">
+        <node id="n2::n0">
           <data key="d5"><![CDATA[Storage_AmazonS3_bucket]]></data>
           <data key="d6">
             <y:SVGNode>
@@ -200,7 +199,7 @@ expired and not finished uploads<y:LabelModel>
             </y:SVGNode>
           </data>
         </node>
-        <node id="n3::n1">
+        <node id="n2::n1">
           <data key="d5"><![CDATA[General_AWSManagementConsole]]></data>
           <data key="d6">
             <y:SVGNode>
@@ -217,7 +216,7 @@ expired and not finished uploads<y:LabelModel>
         </node>
       </graph>
     </node>
-    <edge id="n3::e0" source="n3::n1" target="n3::n0">
+    <edge id="n2::e0" source="n2::n1" target="n2::n0">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="15.0" sy="5.0" tx="0.0" ty="0.0"/>
@@ -251,7 +250,7 @@ expired and not finished uploads<y:LabelModel>
           <y:Path sx="15.0" sy="5.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="45.90625" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="263.078125" x="27.476108911422926" y="-52.953112488589795">2. PUT &lt;pre-signed S3 URL(s) + file(s)&gt;
+          <y:EdgeLabel alignment="center" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="45.90625" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="263.078125" x="27.47610891142284" y="-52.95311248859002">2. PUT &lt;pre-signed S3 URL(s) + file(s)&gt;
 
     NOTE: multipart upload in 10 MB chunks<y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
@@ -271,7 +270,7 @@ expired and not finished uploads<y:LabelModel>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="standard" target="standard"/>
-          <y:EdgeLabel alignment="left" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="101.78125" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="193.71484375" x="58.511779785156705" y="20.80938751141025">Store:
+          <y:EdgeLabel alignment="left" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="101.78125" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="193.71484375" x="58.51177978515659" y="20.80938751141025">Store:
   - &lt;upload ID&gt;
   - &lt;upload URL&gt;
   - list of &lt;pre-signed S3 URLs&gt;
@@ -299,25 +298,15 @@ expired and not finished uploads<y:LabelModel>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e1" source="n0::n4" target="n2">
-      <data key="d10">
-        <y:PolyLineEdge>
-          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
-          <y:LineStyle color="#000000" type="dashed" width="1.0"/>
-          <y:Arrows source="none" target="none"/>
-          <y:BendStyle smoothed="false"/>
-        </y:PolyLineEdge>
-      </data>
-    </edge>
     <edge id="n0::e3" source="n0::n3" target="n0::n0">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="-29.98458984375054" tx="0.0" ty="0.0">
-            <y:Point x="162.28027343750023" y="1012.2441531364103"/>
+            <y:Point x="162.2363281250001" y="1161.7802859489102"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="129.71875" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="218.3359375" x="45.23203125000015" y="-287.02503631671493">1. POST /uploads/
+          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="129.71875" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="218.3359375" x="45.232031250000034" y="-287.02503631671493">1. POST /uploads/
       - &lt;list of files to upload&gt;
     
     RESP
@@ -341,17 +330,60 @@ expired and not finished uploads<y:LabelModel>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="30.01541015624946" tx="0.0" ty="0.0">
-            <y:Point x="162.28027343750023" y="1345.6053281364102"/>
-            <y:Point x="490.7802734375002" y="1345.6053281364102"/>
+            <y:Point x="162.2363281250001" y="1495.1414609489102"/>
+            <y:Point x="490.7363281250001" y="1495.1414609489102"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="31.9375" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="148.7265625" x="57.88671875000023" y="141.1270566520352">3. PATCH /uploads/{id}/
+          <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="31.9375" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="148.7265625" x="57.886718750000114" y="141.1270566520352">3. PATCH /uploads/{id}/
       - state: CREATED<y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
             </y:LabelModel>
             <y:ModelParameter>
               <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="right" ratio="0.4025875190258752" segment="1"/>
+            </y:ModelParameter>
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n0::e5" source="n0::n5" target="n0::n1">
+      <data key="d9"/>
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <y:Point x="861.4863281250002" y="1509.4355718978202"/>
+          </y:Path>
+          <y:LineStyle color="#000000" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="31.9375" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="234.654296875" x="-316.55151367187466" y="14.031275022820182">Create lifecycle policy to delete
+unfinished or old (&gt; 90 days) datasets<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="left" ratio="29.999999999999886" segment="-2"/>
+            </y:ModelParameter>
+            <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n0::e6" source="n0::n5" target="n0::n4">
+      <data key="d9"/>
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <y:Point x="1232.2363281250005" y="1509.4355718978202"/>
+          </y:Path>
+          <y:LineStyle color="#000000" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="17.96875" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="97.498046875" x="92.74133300781295" y="21.015650022820182">state: DELETED<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="right" ratio="1.0" segment="0"/>
             </y:ModelParameter>
             <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/>
           </y:EdgeLabel>

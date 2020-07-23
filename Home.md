@@ -49,6 +49,9 @@ Bucket. Once all data upload is finished, successful upload must be confirmed by
 PATCH request setting `state=CREATED` (otherwise upload will be considered as
 timed out after pre-signed URLs expiration time).
 
+Staging Bucket is regularly cleaned-up from old files (uploads older than 90
+days and timed-out uploads).
+
 ![uploads](images/high-level-api-uploads.png)
 
 ## Dataset Versions and Patches
