@@ -32,30 +32,41 @@ updated using PUT method and can be deleted by DELETE method.
 
 ![datasets](images/high-level-api-datasets.png)
 
+## Getting Dataset to S3
+Before new dataset version (or patch version) is created, dataset must be
+uploaded to **Data Lake Staging S3 Bucket** or **Custom S3 Bucket**.
+
+Custom Bucket can be any S3 bucket where Data Lake has read access permissions.
+Upload is performed using any AWS CLI or GUI tools.
+
+Upload to Data Lake Staging S3 Bucket must be started by POST request to
+`/uploads/` endpoint. This request will return temporary pre-signed S3 URLs for
+all dataset files and mandatory geospatial metadata file and upload URL which
+will be used in next step.
+
+Then, dataset files are uploaded using pre-signed S3 URLs directly to Staging S3
+Bucket. Once all data upload is finished, successful upload must be confirmed by
+PATCH request setting `state=CREATED` (otherwise upload will be considered as
+timed out after pre-signed URLs expiration time).
+
+![uploads](images/high-level-api-uploads.png)
+
 ## Dataset Versions and Patches
 Dataset version is data container in particular version.
 
-Before new dataset version or patch version is created, dataset upload must be
-created using `/dataset/{id}uploads/` endpoint and POST request method. This
-request will return temporary pre-signed S3 URLs for all dataset files and
-mandatory geospatial metadata file.
-
-Dataset files are uploaded using pre-signed S3 URLs directly to **Staging S3
-Bucket**.  Once all data upload is finished, successful upload is confirmed by
-PUT request setting `state=CREATED`.
-
 Once dataset upload to Staging Bucket is finished, new dataset version can be
-created by POST request to `/datasets/{id}/versions/` endpoint. This request
-will trigger dataset validation first and if successful, dataset will be
-migrated to **Storage S3 Bucket**.
+created by POST request to `/datasets/{id}/versions/` endpoint. Upload URL
+received from previous step is used as dataset source for dataset version
+creation request. This request will trigger dataset validation first and if
+successful, dataset will be migrated to **Storage S3 Bucket**.
 
 In case of subsequent need to modify already existing dataset version or dataset
 metadata (for example adding some additional imagery files or updating
 metadata), dataset can be updated using PUT request method to
 `/datasets/{id}/versions/` endpoint. In this case new dataset patch version is
-created and dataset is modified by patch content (TODO: how to delete some
-dataset files using patch ?). The same data validation process as during new
-dataset version creation is applied for dataset patch version creation.
+created and dataset is modified by patch content (TODO: how to remove dataset
+files using patch ?). The same data validation process as during new dataset
+version creation is applied for dataset patch version creation.
 
 ![versions](images/high-level-api-versions.png)
 
