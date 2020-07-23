@@ -68,9 +68,12 @@ re-upload of large dataset.
 ![workspaces](images/high-level-api-workspaces.png)
 
 ## Dataset Metadata
-Dataset geospatial metadata is always uploaded with dataset. Metadata can be
-requested by special GET request method to
-`/dataset/{id}/version/{id}/metadata/` endpoint.
+Data Lake implements [STAC Metadata
+Specification](https://stacspec.org/STAC-api.html) for geospatial metadata
+access. Metadata is always uploaded with dataset.
+
+Root metadata catalog can be requested by GET request method to `/metadata/`
+endpoint.
 
 ![metadata](images/high-level-api-metadata.png)
 
