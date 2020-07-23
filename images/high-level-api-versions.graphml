@@ -206,7 +206,8 @@ S3 Bucket</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="1706.558795440472"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="114.994140625" x="-27.4970703125" y="64.0">Dataset Validation
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="45.90625" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="151.474609375" x="-45.7373046875" y="64.0">Dataset Validation
+Lambda STEP Functions 
 State Machine</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
@@ -222,8 +223,8 @@ State Machine</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="619.5734973549315" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="75.96484375" x="-7.982421875" y="63.99999999999977">Dataset FIle
-Validation</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
+FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -238,8 +239,8 @@ Validation</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="75.96484375" x="-7.982421875" y="63.99999999999977">Dataset FIle
-Validation</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
+FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -254,8 +255,8 @@ Validation</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="992.9265026450689" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="75.96484375" x="-7.982421875" y="63.99999999999977">Dataset FIle
-Validation</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
+FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -458,7 +459,7 @@ S3 Bucket</y:NodeLabel>
         - upload_url
         - commit: True/False
 
-PUT /datasets/{id}/versions/
+PATCH /datasets/{id}/versions/
         - upload_id OR s3_path
         - commit: True/False
 

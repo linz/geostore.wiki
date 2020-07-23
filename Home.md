@@ -55,7 +55,7 @@ days and timed-out uploads).
 ![uploads](images/high-level-api-uploads.png)
 
 ## Dataset Versions and Patches
-Dataset version is data container in particular version.
+Dataset version represents dataset in particular version.
 
 Once dataset upload to Staging Bucket is finished, new dataset version can be
 created by POST request to `/datasets/{id}/versions/` endpoint. Upload URL
@@ -65,7 +65,7 @@ successful, dataset will be migrated to **Storage S3 Bucket**.
 
 In case of subsequent need to modify already existing dataset version or dataset
 metadata (for example adding some additional imagery files or updating
-metadata), dataset can be updated using PUT request method to
+metadata), dataset can be updated using PATCH request method to
 `/datasets/{id}/versions/` endpoint. In this case new dataset patch version is
 created and dataset is modified by patch content (TODO: how to remove dataset
 files using patch ?). The same data validation process as during new dataset
@@ -91,6 +91,11 @@ endpoint.
 
 ![metadata](images/high-level-api-metadata.png)
 
+
+# TODOS:
+ * how to access dataset validation messages
+ * send notifications to user about dataset version creation or validation
+     failure
 
 
 # Pros and Cons of Storing All Datasets as Files
