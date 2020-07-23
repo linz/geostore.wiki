@@ -8,7 +8,8 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
   ID prefix). Geospatial metadata (STAC) will be provided as file with dataset
   data files.
 * data formats:
-    * TIFF files for raster data
+    * COG GeoTIFF files for raster imagery
+    * TIFF files for non-georeferenced imagery
     * Geopackage SQLITE DB for vector data
     * LAS files (?) for Pointcloud
 * proposed user interfaces are:
@@ -50,7 +51,7 @@ migrated to **Storage S3 Bucket**.
 
 In case of subsequent need to modify already existing dataset version or dataset
 metadata (for example adding some additional imagery files or updating
-metadata), dataset can be patched using PUT request method to
+metadata), dataset can be updated using PUT request method to
 `/datasets/{id}/versions/` endpoint. In this case new dataset patch version is
 created and dataset is modified by patch content (TODO: how to delete some
 dataset files using patch ?). The same data validation process as during new
