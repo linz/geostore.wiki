@@ -15,7 +15,7 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 * proposed user interfaces are:
     * Web API (mostly asynchronous, non-blocking)
     * Python CLI using API
-    * QGIS client via API or Web client using API
+    * Web client using API
 
 
 # API
@@ -23,6 +23,10 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 ![authentication](images/high-level-api-authentication.png)
 
 ## Datasets
+### MVP 1
+![datasets-mvp1](images/high-level-api-datasets-mvp1.png)
+
+### Target Version
 Dataset must be created before any data is uploaded. Dataset creation requires
 properties like title, description, dataset type. Dataset creation request will
 automatically add bunch of creation metadata like creation user, time ... .
@@ -32,7 +36,12 @@ updated using PUT method and can be deleted by DELETE method.
 
 ![datasets](images/high-level-api-datasets.png)
 
+
 ## Getting Dataset to S3
+### MVP 1
+![uploads-mvp1](images/high-level-api-uploads-mvp1.png)
+
+### Target Version
 Before new dataset version (or patch version) is created, dataset must be
 uploaded to **Data Lake Staging S3 Bucket** or **Custom S3 Bucket**.
 
@@ -54,7 +63,12 @@ days and timed-out uploads).
 
 ![uploads](images/high-level-api-uploads.png)
 
+
 ## Dataset Versions and Patches
+### MVP 1
+![versions-mvp1](images/high-level-api-versions-mvp1.png)
+
+### Target Version
 Dataset version represents dataset in particular version.
 
 Once dataset upload to Staging Bucket is finished, new dataset version can be
@@ -82,6 +96,10 @@ re-upload of large dataset.
 ![workspaces](images/high-level-api-workspaces.png)
 
 ## Dataset Metadata
+### MVP 1
+![metadata-mvp1](images/high-level-api-metadata-mvp-1.png)
+
+### Target Version
 Data Lake implements [STAC Metadata
 Specification](https://stacspec.org/STAC-api.html) for geospatial metadata
 access. Metadata is always uploaded with dataset.

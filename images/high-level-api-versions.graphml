@@ -129,7 +129,7 @@ Custom S3 Bucket</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="807.9882923499558" y="2534.727731464447"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="164.705078125" x="-52.3525390625" y="64.00000000000023">S3 Batch Dataset Copy to
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="164.705078125" x="-52.3525390625" y="64.0">S3 Batch Dataset Copy to
 Data Lake Storage Bucket </y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
@@ -223,8 +223,8 @@ State Machine</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="619.5734973549315" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
-FIle Validation Job</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="152.177734375" x="-46.0888671875" y="63.99999999999977">AWS Batch Dataset
+Single FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -239,8 +239,8 @@ FIle Validation Job</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
-FIle Validation Job</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="152.177734375" x="-46.0888671875" y="63.99999999999977">AWS Batch Dataset
+Single FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -255,8 +255,8 @@ FIle Validation Job</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="992.9265026450689" y="1956.6310595602902"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="120.806640625" x="-30.4033203125" y="63.99999999999977">AWS Batch Dataset
-FIle Validation Job</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="152.177734375" x="-46.0888671875" y="63.99999999999977">AWS Batch Dataset
+Single FIle Validation Job</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="6"/>
@@ -287,8 +287,8 @@ File Batch Validation</y:NodeLabel>
               <y:Geometry height="60.0" width="60.0" x="806.2500000000002" y="2136.973615874542"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="142.890625" x="-41.4453125" y="64.0">Validate All Dataset
-Files Validation Results</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="sandwich" modelPosition="s" textColor="#000000" visible="true" width="124.6796875" x="-32.33984375" y="64.0">Final Whole Dataset
+Validation</y:NodeLabel>
               <y:SVGNodeProperties usingVisualBounds="true"/>
               <y:SVGModel svgBoundsPolicy="0">
                 <y:SVGContent refid="2"/>
@@ -456,7 +456,7 @@ S3 Bucket</y:NodeLabel>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
           <y:EdgeLabel alignment="left" backgroundColor="#FFCC99" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="171.625" lineColor="#993300" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="218.060546875" x="24.969726562500227" y="21.015566750845892">POST /datasets/{id}/versions/
-        - upload_url
+        - upload_id OR s3_path
         - commit: True/False
 
 PATCH /datasets/{id}/versions/
@@ -484,7 +484,7 @@ RESP
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="left" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="59.875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="100.427734375" x="105.15533447265648" y="18.242441750845956">Store:
+          <y:EdgeLabel alignment="left" backgroundColor="#99CCFF" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" height="59.875" lineColor="#000080" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="100.427734375" x="105.15533447265648" y="18.242441750845956">Store:
   - &lt;version ID&gt;
   - &lt;patch ID&gt;
   - state<y:LabelModel>
@@ -700,7 +700,6 @@ RESP
       </data>
     </edge>
     <edge id="n0::e12" source="n0::n14" target="n0::n11">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -713,7 +712,6 @@ RESP
       </data>
     </edge>
     <edge id="n0::e13" source="n0::n14" target="n0::n12">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -724,7 +722,6 @@ RESP
       </data>
     </edge>
     <edge id="n0::e14" source="n0::n14" target="n0::n13">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -737,7 +734,6 @@ RESP
       </data>
     </edge>
     <edge id="n0::e15" source="n0::n10" target="n0::n14">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="-11.771410116076822"/>
@@ -748,7 +744,6 @@ RESP
       </data>
     </edge>
     <edge id="n0::e16" source="n0::n12" target="n0::n3">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="-1.24412909456737" ty="15.809486943899401">
@@ -757,7 +752,7 @@ RESP
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="31.9375" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="107.359375" x="190.4806473088529" y="90.4802819392894">Store dataset file
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="31.9375" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="107.359375" x="190.4806473088529" y="90.4802819392894">Store single file
 validation results<y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
             </y:LabelModel>
@@ -771,7 +766,6 @@ validation results<y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e17" source="n0::n13" target="n0::n3">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="24.518390605871218">
@@ -785,7 +779,6 @@ validation results<y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e18" source="n0::n11" target="n0::n3">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="3.9201435955753823" ty="10.832970565629694">
@@ -800,7 +793,6 @@ validation results<y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e19" source="n0::n12" target="n0::n15">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -811,7 +803,6 @@ validation results<y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e20" source="n0::n15" target="n0::n3">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="1.24412909456737" ty="21.424226364423475">
@@ -820,7 +811,7 @@ validation results<y:LabelModel>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="31.9375" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="124.45703125" x="188.4470081094064" y="74.33770601496417">Store whole dataset
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" height="31.9375" lineColor="#000000" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="114.830078125" x="193.2604846719064" y="74.33770601496417">Store final dataset
 validation results <y:LabelModel>
               <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
             </y:LabelModel>
@@ -834,7 +825,6 @@ validation results <y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e21" source="n0::n15" target="n0::n16">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -845,7 +835,6 @@ validation results <y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e22" source="n0::n16" target="n0::n3">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="9.241617090687896" ty="8.88901885536825">
@@ -867,7 +856,6 @@ validation results <y:LabelModel>
       </data>
     </edge>
     <edge id="n0::e23" source="n0::n16" target="n0::n5">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="-1.7382923499556" ty="10.612090893701406"/>
