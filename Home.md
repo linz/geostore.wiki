@@ -97,7 +97,7 @@ re-upload of large dataset.
 
 ## Dataset Metadata
 ### MVP 1
-![metadata-mvp1](images/high-level-api-metadata-mvp-1.png)
+![metadata-mvp1](images/high-level-api-metadata-mvp1.png)
 
 ### Target Version
 Data Lake implements [STAC Metadata
