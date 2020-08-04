@@ -23,14 +23,20 @@ _NOTE: This document will be migrated to Confluence once ready for public view._
 ![authentication](images/high-level-api-authentication.png)
 
 ## Datasets
-### MVP 1
-![datasets-mvp1](images/high-level-api-datasets-mvp1.png)
-
-### Target Version
 Dataset must be created before any data is uploaded. Dataset creation requires
 properties like title, description, dataset type. Dataset creation request will
 automatically add bunch of creation metadata like creation user, time ... .
 
+### MVP 1
+New dataset is created by Lambda function call from lightweight Python CLI.
+
+Only limited amount of dataset properties, which doesn't exist in dataset STAC
+metadata file, are passed in to this function. This is to avoid duplicate
+storage and maintenance of the same information.
+
+![datasets-mvp1](images/high-level-api-datasets-mvp1.png)
+
+### Target Version
 New dataset is created by POST request method to `/datasets/` endpoint, can be
 updated using PUT method and can be deleted by DELETE method.
 
@@ -38,15 +44,20 @@ updated using PUT method and can be deleted by DELETE method.
 
 
 ## Getting Dataset to S3
-### MVP 1
-![uploads-mvp1](images/high-level-api-uploads-mvp1.png)
-
-### Target Version
 Before new dataset version (or patch version) is created, dataset must be
-uploaded to **Data Lake Staging S3 Bucket** or **Custom S3 Bucket**.
+uploaded to **Data Lake Staging S3 Bucket (Target Version only)** or **Custom S3
+Bucket**.
 
 Custom Bucket can be any S3 bucket where Data Lake has read access permissions.
 Upload is performed using any AWS CLI or GUI tools.
+
+### MVP 1
+Upload to Custom S3 Bucket is done using any S3 compatible client software.
+
+![uploads-mvp1](images/high-level-api-uploads-mvp1.png)
+
+### Target Version
+Upload to Custom S3 Bucket is done using any S3 compatible client software.
 
 Upload to Data Lake Staging S3 Bucket must be started by POST request to
 `/uploads/` endpoint. This request will return temporary pre-signed S3 URLs for
@@ -65,17 +76,25 @@ days and timed-out uploads).
 
 
 ## Dataset Versions and Patches
+Dataset version represents dataset in particular version.
+
 ### MVP 1
+Once dataset upload to Custom S3 Bucket is finished, new dataset version is
+created by Lambda function call from lightweight Python CLI.
+
+Upload URL received from previous step is used as dataset source for dataset
+version creation request. This request will trigger dataset validation first and
+if successful, dataset will be migrated to **Storage S3 Bucket**.
+
 ![versions-mvp1](images/high-level-api-versions-mvp1.png)
 
 ### Target Version
-Dataset version represents dataset in particular version.
+Once dataset upload to Staging or Custom S3 Bucket is finished, new dataset
+version can be created by POST request to `/datasets/{id}/versions/` endpoint.
 
-Once dataset upload to Staging Bucket is finished, new dataset version can be
-created by POST request to `/datasets/{id}/versions/` endpoint. Upload URL
-received from previous step is used as dataset source for dataset version
-creation request. This request will trigger dataset validation first and if
-successful, dataset will be migrated to **Storage S3 Bucket**.
+Upload URL received from previous step is used as dataset source for dataset
+version creation request. This request will trigger dataset validation first and
+if successful, dataset will be migrated to **Storage S3 Bucket**.
 
 In case of subsequent need to modify already existing dataset version or dataset
 metadata (for example adding some additional imagery files or updating
@@ -96,14 +115,17 @@ re-upload of large dataset.
 ![workspaces](images/high-level-api-workspaces.png)
 
 ## Dataset Metadata
-### MVP 1
-![metadata-mvp1](images/high-level-api-metadata-mvp1.png)
-
-### Target Version
 Data Lake implements [STAC Metadata
 Specification](https://stacspec.org/STAC-api.html) for geospatial metadata
 access. Metadata is always uploaded with dataset.
 
+### MVP 1
+Root metadata catalog can be requested by GET request method to
+`<S3-BUCKET-URL>/metadata/` endpoint.
+
+![metadata-mvp1](images/high-level-api-metadata-mvp1.png)
+
+### Target Version
 Root metadata catalog can be requested by GET request method to `/metadata/`
 endpoint.
 
