@@ -1,7 +1,17 @@
-
 # Code review checklist
 
 This document is meant to give general hints for code reviewers. It should not be considered a complete set of things to consider, and should not include anything which is currently being validated automatically.
+
+## Dockerfiles
+
+- Don't pin `apt` package versions.
+
+   [Rationale](https://github.com/linz/geospatial-data-lake/pull/171#discussion_r553474554):
+
+   - Distributions should only get patch-level upgrades, making breakage unlikely.
+   - Manually upgrading these packages in a timely fashion is a fair bit of overhead.
+   - To be on the safe side we'd have to lock the versions of the dependencies in addition to the top-level packages, which is even more overhead. Apt AFAIK does not have a lockfile mechanism like NPM and Poetry.
+   - [Dependabot does not yet patch Dockerfile package installs](https://github.com/dependabot/dependabot-core/issues/2129). This would fix all of the issues above, probably flipping this recommendation.
 
 ## Testing
 
