@@ -1,5 +1,3 @@
-# Code review checklist
-
 This document is meant to give general hints for code reviewers. It should not be considered a complete set of things to consider, and should not include anything which is currently being validated automatically.
 
 ## Dockerfiles
